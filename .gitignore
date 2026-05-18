@@ -1,0 +1,30 @@
+# Unity generated folders
+UnityClient/Library/
+UnityClient/Temp/
+UnityClient/Obj/
+UnityClient/Build/
+UnityClient/Builds/
+UnityClient/Logs/
+UnityClient/UserSettings/
+
+# Visual Studio / Rider / VS Code
+UnityClient/.vs/
+UnityClient/.idea/
+UnityClient/.vscode/
+UnityClient/*.csproj
+UnityClient/*.sln
+UnityClient/*.user
+UnityClient/*.booproj
+UnityClient/*.pidb
+UnityClient/*.suo
+UnityClient/*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Claude / AI local cache if any
+.claude/

@@ -1,0 +1,25 @@
+id: TASK-001
+title: Unity Project Setup
+status: pending
+assigned_to: unity-dev
+priority: high
+depends_on: []
+blocks: []
+
+description: |
+  Initialize the Unity project for PixelApartmentGame.
+  Set up the base directory structure, project settings, and initial scene.
+
+acceptance_criteria:
+  - Unity project created with 2022 LTS
+  - Project directory structure matches the spec layout
+  - Initial empty scene created (Main.unity)
+  - .gitignore configured for Unity projects
+  - Project opens and runs without errors
+
+steps:
+  - Create new Unity 2D project in this directory
+  - Configure project settings (resolution, pixel-perfect camera)
+  - Set up folder structure: Assets/Scripts, Assets/Sprites, Assets/Scenes, Assets/Prefabs, Assets/ScriptableObjects
+  - Create Main.unity with a basic camera setup
+  - Add Unity .gitignore

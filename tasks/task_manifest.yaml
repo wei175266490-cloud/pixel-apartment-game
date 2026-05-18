@@ -1,0 +1,10 @@
+# Task Manifest
+# Lists all tasks and their current status for PixelApartmentGame.
+
+tasks:
+  - id: TASK-001
+    file: TASK-001-project-setup.yaml
+    status: pending
+    assigned_to: unity-dev
+    priority: high
+    summary: Initialize Unity project and directory structure
